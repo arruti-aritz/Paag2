@@ -1,0 +1,8 @@
+C:\Users\arruti.aritz\Desktop\GrafikoaDll\GrafikoaDll\bin\Debug\GrafikoaDll.dll
+C:\Users\arruti.aritz\Desktop\GrafikoaDll\GrafikoaDll\bin\Debug\GrafikoaDll.pdb
+C:\Users\arruti.aritz\Desktop\GrafikoaDll\GrafikoaDll\obj\Debug\GrafikoaDll.csproj.AssemblyReference.cache
+C:\Users\arruti.aritz\Desktop\GrafikoaDll\GrafikoaDll\obj\Debug\GrafikoaDll.Grafikoa.resources
+C:\Users\arruti.aritz\Desktop\GrafikoaDll\GrafikoaDll\obj\Debug\GrafikoaDll.csproj.GenerateResource.cache
+C:\Users\arruti.aritz\Desktop\GrafikoaDll\GrafikoaDll\obj\Debug\GrafikoaDll.csproj.CoreCompileInputs.cache
+C:\Users\arruti.aritz\Desktop\GrafikoaDll\GrafikoaDll\obj\Debug\GrafikoaDll.dll
+C:\Users\arruti.aritz\Desktop\GrafikoaDll\GrafikoaDll\obj\Debug\GrafikoaDll.pdb

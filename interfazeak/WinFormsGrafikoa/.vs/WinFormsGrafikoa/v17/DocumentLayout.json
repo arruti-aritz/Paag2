@@ -1,0 +1,94 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arruti.aritz\\Desktop\\WinFormsGrafikoa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ECC6499A-1855-44AC-9C44-8F045415B9C4}|probaBi\\probaBi.csproj|c:\\users\\arruti.aritz\\desktop\\winformsgrafikoa\\probabi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ECC6499A-1855-44AC-9C44-8F045415B9C4}|probaBi\\probaBi.csproj|solutionrelative:probabi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D54589E-512F-4311-AE11-23BB78799B4B}|WinFormsGrafikoa\\WinFormsGrafikoa.csproj|c:\\users\\arruti.aritz\\desktop\\winformsgrafikoa\\winformsgrafikoa\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8D54589E-512F-4311-AE11-23BB78799B4B}|WinFormsGrafikoa\\WinFormsGrafikoa.csproj|solutionrelative:winformsgrafikoa\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D54589E-512F-4311-AE11-23BB78799B4B}|WinFormsGrafikoa\\WinFormsGrafikoa.csproj|c:\\users\\arruti.aritz\\desktop\\winformsgrafikoa\\winformsgrafikoa\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D54589E-512F-4311-AE11-23BB78799B4B}|WinFormsGrafikoa\\WinFormsGrafikoa.csproj|solutionrelative:winformsgrafikoa\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D54589E-512F-4311-AE11-23BB78799B4B}|WinFormsGrafikoa\\WinFormsGrafikoa.csproj|c:\\users\\arruti.aritz\\desktop\\winformsgrafikoa\\winformsgrafikoa\\datua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D54589E-512F-4311-AE11-23BB78799B4B}|WinFormsGrafikoa\\WinFormsGrafikoa.csproj|solutionrelative:winformsgrafikoa\\datua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\WinFormsGrafikoa\\probaBi\\Form1.cs",
+              "RelativeDocumentMoniker": "probaBi\\Form1.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\WinFormsGrafikoa\\probaBi\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "probaBi\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:51:27.147Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Datua.cs",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\WinFormsGrafikoa\\WinFormsGrafikoa\\Datua.cs",
+              "RelativeDocumentMoniker": "WinFormsGrafikoa\\Datua.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\WinFormsGrafikoa\\WinFormsGrafikoa\\Datua.cs",
+              "RelativeToolTip": "WinFormsGrafikoa\\Datua.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:54:50.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\WinFormsGrafikoa\\WinFormsGrafikoa\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsGrafikoa\\Form1.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\WinFormsGrafikoa\\WinFormsGrafikoa\\Form1.cs",
+              "RelativeToolTip": "WinFormsGrafikoa\\Form1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:52:20.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\WinFormsGrafikoa\\WinFormsGrafikoa\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsGrafikoa\\Form1.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\WinFormsGrafikoa\\WinFormsGrafikoa\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WinFormsGrafikoa\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:45:36.712Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

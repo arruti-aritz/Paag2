@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arruti.aritz\\Desktop\\KaixoDLL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12024C1B-AA71-4F0E-AC34-B9A243413EE0}|KaixoDLL\\KaixoDLL.csproj|c:\\users\\arruti.aritz\\desktop\\kaixodll\\kaixodll\\kaixo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12024C1B-AA71-4F0E-AC34-B9A243413EE0}|KaixoDLL\\KaixoDLL.csproj|solutionrelative:kaixodll\\kaixo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12024C1B-AA71-4F0E-AC34-B9A243413EE0}|KaixoDLL\\KaixoDLL.csproj|c:\\users\\arruti.aritz\\desktop\\kaixodll\\kaixodll\\kaixo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12024C1B-AA71-4F0E-AC34-B9A243413EE0}|KaixoDLL\\KaixoDLL.csproj|solutionrelative:kaixodll\\kaixo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Kaixo.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\KaixoDLL\\KaixoDLL\\Kaixo.Designer.cs",
+              "RelativeDocumentMoniker": "KaixoDLL\\Kaixo.Designer.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\KaixoDLL\\KaixoDLL\\Kaixo.Designer.cs",
+              "RelativeToolTip": "KaixoDLL\\Kaixo.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:08:17.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Kaixo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\KaixoDLL\\KaixoDLL\\Kaixo.cs",
+              "RelativeDocumentMoniker": "KaixoDLL\\Kaixo.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\KaixoDLL\\KaixoDLL\\Kaixo.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "KaixoDLL\\Kaixo.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:06:04.07Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

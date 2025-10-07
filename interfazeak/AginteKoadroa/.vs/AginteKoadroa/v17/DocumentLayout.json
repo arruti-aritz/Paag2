@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|c:\\users\\arruti.aritz\\desktop\\agintekoadroa\\agintekoadroa\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|solutionrelative:agintekoadroa\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\agintekoadroa\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|solutionrelative:agintekoadroa\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\agintekoadroa\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|solutionrelative:agintekoadroa\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\agintekoadroa\\models\\saltzailea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|solutionrelative:agintekoadroa\\models\\saltzailea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\agintekoadroa\\models\\salmenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|solutionrelative:agintekoadroa\\models\\salmenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\agintekoadroa\\models\\bezeroa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|solutionrelative:agintekoadroa\\models\\bezeroa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\agintekoadroa\\models\\salmentadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|solutionrelative:agintekoadroa\\models\\salmentadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\agintekoadroa\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}|AginteKoadroa\\AginteKoadroa.csproj|solutionrelative:agintekoadroa\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Saltzailea.cs",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Models\\Saltzailea.cs",
+              "RelativeDocumentMoniker": "AginteKoadroa\\Models\\Saltzailea.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Models\\Saltzailea.cs",
+              "RelativeToolTip": "AginteKoadroa\\Models\\Saltzailea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:40:48.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Salmenta.cs",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Models\\Salmenta.cs",
+              "RelativeDocumentMoniker": "AginteKoadroa\\Models\\Salmenta.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Models\\Salmenta.cs",
+              "RelativeToolTip": "AginteKoadroa\\Models\\Salmenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:39:56.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Bezeroa.cs",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Models\\Bezeroa.cs",
+              "RelativeDocumentMoniker": "AginteKoadroa\\Models\\Bezeroa.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Models\\Bezeroa.cs",
+              "RelativeToolTip": "AginteKoadroa\\Models\\Bezeroa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:39:09.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalmentaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Models\\SalmentaDbContext.cs",
+              "RelativeDocumentMoniker": "AginteKoadroa\\Models\\SalmentaDbContext.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Models\\SalmentaDbContext.cs",
+              "RelativeToolTip": "AginteKoadroa\\Models\\SalmentaDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:38:26.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\App.config",
+              "RelativeDocumentMoniker": "AginteKoadroa\\App.config",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\App.config",
+              "RelativeToolTip": "AginteKoadroa\\App.config",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-30T08:53:08.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Form1.cs",
+              "RelativeDocumentMoniker": "AginteKoadroa\\Form1.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Form1.cs",
+              "RelativeToolTip": "AginteKoadroa\\Form1.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T08:14:07.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "AginteKoadroa\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Form1.Designer.cs",
+              "RelativeToolTip": "AginteKoadroa\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T08:06:13.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Form1.cs",
+              "RelativeDocumentMoniker": "AginteKoadroa\\Form1.cs",
+              "ToolTip": "C:\\Users\\arruti.aritz\\Desktop\\AginteKoadroa\\AginteKoadroa\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AginteKoadroa\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:07:08.81Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\bin\Debug\KaixoForms.exe.config
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\bin\Debug\KaixoForms.exe
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\bin\Debug\KaixoForms.pdb
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\bin\Debug\KaixoDLL.dll
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\bin\Debug\KaixoDLL.pdb
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\obj\Debug\KaixoForms.csproj.AssemblyReference.cache
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\obj\Debug\KaixoForms.btnKaixo.resources
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\obj\Debug\KaixoForms.Properties.Resources.resources
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\obj\Debug\KaixoForms.csproj.GenerateResource.cache
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\obj\Debug\KaixoForms.csproj.CoreCompileInputs.cache
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\obj\Debug\KaixoForms.csproj.Up2Date
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\obj\Debug\KaixoForms.exe
+C:\Users\arruti.aritz\Desktop\KaixoForms\KaixoForms\obj\Debug\KaixoForms.pdb

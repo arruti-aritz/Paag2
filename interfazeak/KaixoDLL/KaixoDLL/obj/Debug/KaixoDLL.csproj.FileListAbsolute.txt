@@ -1,0 +1,6 @@
+C:\Users\arruti.aritz\Desktop\KaixoDLL\KaixoDLL\bin\Debug\KaixoDLL.dll
+C:\Users\arruti.aritz\Desktop\KaixoDLL\KaixoDLL\bin\Debug\KaixoDLL.pdb
+C:\Users\arruti.aritz\Desktop\KaixoDLL\KaixoDLL\obj\Debug\KaixoDLL.csproj.AssemblyReference.cache
+C:\Users\arruti.aritz\Desktop\KaixoDLL\KaixoDLL\obj\Debug\KaixoDLL.csproj.CoreCompileInputs.cache
+C:\Users\arruti.aritz\Desktop\KaixoDLL\KaixoDLL\obj\Debug\KaixoDLL.dll
+C:\Users\arruti.aritz\Desktop\KaixoDLL\KaixoDLL\obj\Debug\KaixoDLL.pdb

@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AginteKoadroa", "AginteKoadroa\AginteKoadroa.csproj", "{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "AginteKoadroaSetup", "AginteKoadroaSetup\AginteKoadroaSetup.vdproj", "{C49A2AC1-BF78-BCC8-2CFA-00DD1916C81D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}.Debug|Any CPU.ActiveCfg = Release|Any CPU
+		{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}.Debug|Any CPU.Build.0 = Release|Any CPU
+		{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7D01D6E-3C31-4BDF-BA8F-11CB76826AA3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C49A2AC1-BF78-BCC8-2CFA-00DD1916C81D}.Debug|Any CPU.ActiveCfg = Debug
+		{C49A2AC1-BF78-BCC8-2CFA-00DD1916C81D}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {330BB291-0C02-420A-9613-53228915D876}
+	EndGlobalSection
+EndGlobal

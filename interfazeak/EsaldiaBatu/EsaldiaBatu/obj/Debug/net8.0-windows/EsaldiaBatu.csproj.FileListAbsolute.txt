@@ -1,0 +1,16 @@
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\bin\Debug\net8.0-windows\EsaldiaBatu.exe
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\bin\Debug\net8.0-windows\EsaldiaBatu.deps.json
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\bin\Debug\net8.0-windows\EsaldiaBatu.runtimeconfig.json
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\bin\Debug\net8.0-windows\EsaldiaBatu.dll
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\bin\Debug\net8.0-windows\EsaldiaBatu.pdb
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\EsaldiaBatu.Form1.resources
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\EsaldiaBatu.csproj.GenerateResource.cache
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\EsaldiaBatu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\EsaldiaBatu.AssemblyInfoInputs.cache
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\EsaldiaBatu.AssemblyInfo.cs
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\EsaldiaBatu.csproj.CoreCompileInputs.cache
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\EsaldiaBatu.dll
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\refint\EsaldiaBatu.dll
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\EsaldiaBatu.pdb
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\EsaldiaBatu.genruntimeconfig.cache
+C:\Users\arruti.aritz\Desktop\EsaldiaBatu\EsaldiaBatu\obj\Debug\net8.0-windows\ref\EsaldiaBatu.dll

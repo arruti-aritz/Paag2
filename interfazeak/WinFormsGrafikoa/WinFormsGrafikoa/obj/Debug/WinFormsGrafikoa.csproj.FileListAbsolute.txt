@@ -1,0 +1,14 @@
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\bin\Debug\WinFormsGrafikoa.exe.config
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\bin\Debug\WinFormsGrafikoa.exe
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\bin\Debug\WinFormsGrafikoa.pdb
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\bin\Debug\GrafikoaDll.dll
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\bin\Debug\GrafikoaDll.pdb
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\obj\Debug\WinFormsGrafikoa.csproj.AssemblyReference.cache
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\obj\Debug\WinFormsGrafikoa.Form1.resources
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\obj\Debug\WinFormsGrafikoa.Properties.Resources.resources
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\obj\Debug\WinFormsGrafikoa.csproj.GenerateResource.cache
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\obj\Debug\WinFormsGrafikoa.csproj.CoreCompileInputs.cache
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\obj\Debug\WinForms.E30B4468.Up2Date
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\obj\Debug\WinFormsGrafikoa.exe
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\obj\Debug\WinFormsGrafikoa.pdb
+C:\Users\arruti.aritz\Desktop\WinFormsGrafikoa\WinFormsGrafikoa\obj\Debug\WinFormsGrafikoa.exe.config
